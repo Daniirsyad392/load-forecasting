@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-20 14:45:32",
-  "voltage": 252.0,
-  "current": 1.755,
-  "power": 3.664,
+  "timestamp": "2026-12-20 14:45:38",
+  "voltage": 252.1,
+  "current": 1.729,
+  "power": 3.59,
   "energy": 26978.0,
-  "daily_avg_power": 3.6414444444444447,
-  "samples_today": 9,
+  "daily_avg_power": 3.6363,
+  "samples_today": 10,
   "location": "Banting, Selangor",
   "next_day_date": "2026-12-21",
   "next_day_temp_c": 29.5,
@@ -52,6 +52,14 @@
     }
   ],
   "recent_readings": [
+    {
+      "timestamp": "2026-12-20 14:45:38",
+      "voltage_v": 252.1,
+      "current_a": 1.729,
+      "power_w": 3.6,
+      "energy_kwh": 26978.0,
+      "next_day_pred_w": 283.2
+    },
     {
       "timestamp": "2026-12-20 14:45:32",
       "voltage_v": 252.0,
