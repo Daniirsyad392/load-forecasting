@@ -1,265 +1,265 @@
 {
-  "timestamp": "2027-01-01 04:59:59",
-  "voltage": 238.7,
-  "current": 0.022,
-  "power": 3.2,
-  "energy": 119.761,
-  "daily_avg_power": 3.3,
+  "timestamp": "2027-01-01 05:04:59",
+  "voltage": 238.8,
+  "current": 0.021,
+  "power": 3.1,
+  "energy": 119.762,
+  "daily_avg_power": 3.4,
   "samples_today": 25,
   "location": "Banting, Selangor",
   "next_day_date": "2027-01-02",
   "next_day_temp_c": 28.3,
   "next_day_condition": "Rain / Showers",
   "weather_factor": 0.98,
-  "base_predicted_power": 176.1,
-  "next_day_predicted_power": 172.6,
+  "base_predicted_power": 158.6,
+  "next_day_predicted_power": 155.4,
   "forecast_outlook": [
     {
       "date": "2027-01-01",
       "temp_c": 27.7,
       "max_temp_c": 31.2,
       "condition": "Rain / Showers",
-      "base_pred_w": 176.1,
+      "base_pred_w": 158.6,
       "factor": 0.96,
-      "weather_pred_w": 169.1
+      "weather_pred_w": 152.3
     },
     {
       "date": "2027-01-02",
       "temp_c": 28.3,
       "max_temp_c": 32.6,
       "condition": "Rain / Showers",
-      "base_pred_w": 176.1,
+      "base_pred_w": 158.6,
       "factor": 0.98,
-      "weather_pred_w": 172.6
+      "weather_pred_w": 155.4
     },
     {
       "date": "2027-01-03",
       "temp_c": 28.4,
       "max_temp_c": 32.6,
       "condition": "Rain / Showers",
-      "base_pred_w": 176.1,
+      "base_pred_w": 158.6,
       "factor": 0.98,
-      "weather_pred_w": 172.6
+      "weather_pred_w": 155.4
     },
     {
       "date": "2027-01-04",
       "temp_c": 28.1,
       "max_temp_c": 31.6,
       "condition": "Rain / Showers",
-      "base_pred_w": 176.1,
+      "base_pred_w": 158.6,
       "factor": 0.97,
-      "weather_pred_w": 170.8
+      "weather_pred_w": 153.8
     },
     {
       "date": "2027-01-05",
       "temp_c": 27.5,
       "max_temp_c": 30.7,
       "condition": "Rain / Showers",
-      "base_pred_w": 176.1,
+      "base_pred_w": 158.6,
       "factor": 0.95,
-      "weather_pred_w": 167.3
+      "weather_pred_w": 150.7
     }
   ],
   "recent_readings": [
     {
-      "timestamp": "2027-01-01 04:59:59",
-      "voltage_v": 238.7,
-      "current_a": 0.022,
-      "power_w": 3.2,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:57",
-      "voltage_v": 238.7,
-      "current_a": 0.022,
-      "power_w": 3.3,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:55",
-      "voltage_v": 238.7,
-      "current_a": 0.021,
-      "power_w": 3.0,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:52",
-      "voltage_v": 238.6,
-      "current_a": 0.025,
-      "power_w": 3.6,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:50",
-      "voltage_v": 238.6,
-      "current_a": 0.025,
-      "power_w": 3.6,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:47",
-      "voltage_v": 238.6,
+      "timestamp": "2027-01-01 05:04:59",
+      "voltage_v": 238.8,
       "current_a": 0.021,
       "power_w": 3.1,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:45",
-      "voltage_v": 238.7,
-      "current_a": 0.022,
-      "power_w": 3.2,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:43",
-      "voltage_v": 238.7,
-      "current_a": 0.022,
-      "power_w": 3.2,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:40",
-      "voltage_v": 238.6,
-      "current_a": 0.025,
-      "power_w": 3.0,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:38",
-      "voltage_v": 238.7,
+      "timestamp": "2027-01-01 05:04:57",
+      "voltage_v": 238.8,
       "current_a": 0.025,
       "power_w": 3.6,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:36",
-      "voltage_v": 238.6,
+      "timestamp": "2027-01-01 05:04:55",
+      "voltage_v": 238.8,
+      "current_a": 0.025,
+      "power_w": 3.6,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:52",
+      "voltage_v": 238.8,
+      "current_a": 0.022,
+      "power_w": 3.1,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:50",
+      "voltage_v": 238.7,
+      "current_a": 0.026,
+      "power_w": 3.8,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:47",
+      "voltage_v": 238.7,
+      "current_a": 0.025,
+      "power_w": 3.7,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:45",
+      "voltage_v": 238.8,
+      "current_a": 0.023,
+      "power_w": 2.9,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:43",
+      "voltage_v": 238.9,
+      "current_a": 0.025,
+      "power_w": 3.1,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:40",
+      "voltage_v": 238.9,
+      "current_a": 0.025,
+      "power_w": 3.6,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:38",
+      "voltage_v": 238.8,
       "current_a": 0.025,
       "power_w": 3.5,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:33",
-      "voltage_v": 238.6,
-      "current_a": 0.021,
-      "power_w": 3.0,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:31",
-      "voltage_v": 238.6,
-      "current_a": 0.021,
-      "power_w": 3.0,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:28",
-      "voltage_v": 238.6,
+      "timestamp": "2027-01-01 05:04:35",
+      "voltage_v": 238.8,
       "current_a": 0.022,
       "power_w": 3.2,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:26",
-      "voltage_v": 238.6,
-      "current_a": 0.027,
-      "power_w": 3.8,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:24",
-      "voltage_v": 238.6,
+      "timestamp": "2027-01-01 05:04:33",
+      "voltage_v": 238.8,
       "current_a": 0.026,
-      "power_w": 3.7,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "power_w": 3.8,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:21",
-      "voltage_v": 238.6,
-      "current_a": 0.023,
+      "timestamp": "2027-01-01 05:04:31",
+      "voltage_v": 238.9,
+      "current_a": 0.025,
+      "power_w": 3.6,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:28",
+      "voltage_v": 238.9,
+      "current_a": 0.026,
       "power_w": 3.0,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:19",
+      "timestamp": "2027-01-01 05:04:26",
+      "voltage_v": 238.8,
+      "current_a": 0.025,
+      "power_w": 3.6,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:24",
+      "voltage_v": 238.8,
+      "current_a": 0.024,
+      "power_w": 3.6,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:21",
       "voltage_v": 238.8,
       "current_a": 0.02,
       "power_w": 2.9,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:16",
+      "timestamp": "2027-01-01 05:04:19",
+      "voltage_v": 238.8,
+      "current_a": 0.02,
+      "power_w": 3.1,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:16",
       "voltage_v": 238.7,
-      "current_a": 0.021,
-      "power_w": 3.0,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "current_a": 0.023,
+      "power_w": 3.4,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:14",
+      "timestamp": "2027-01-01 05:04:14",
       "voltage_v": 238.7,
-      "current_a": 0.025,
-      "power_w": 3.6,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:12",
-      "voltage_v": 238.8,
-      "current_a": 0.025,
-      "power_w": 3.6,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:09",
-      "voltage_v": 238.8,
-      "current_a": 0.022,
-      "power_w": 3.3,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:07",
-      "voltage_v": 238.8,
-      "current_a": 0.025,
-      "power_w": 3.5,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
-    },
-    {
-      "timestamp": "2027-01-01 04:59:05",
-      "voltage_v": 238.8,
       "current_a": 0.027,
-      "power_w": 3.5,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "power_w": 3.9,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     },
     {
-      "timestamp": "2027-01-01 04:59:02",
+      "timestamp": "2027-01-01 05:04:12",
       "voltage_v": 238.8,
+      "current_a": 0.026,
+      "power_w": 3.7,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:09",
+      "voltage_v": 238.8,
+      "current_a": 0.023,
+      "power_w": 2.9,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:07",
+      "voltage_v": 238.9,
+      "current_a": 0.02,
+      "power_w": 2.9,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:05",
+      "voltage_v": 238.9,
       "current_a": 0.025,
-      "power_w": 3.5,
-      "energy_kwh": 119.761,
-      "next_day_pred_w": 172.6
+      "power_w": 3.7,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
+    },
+    {
+      "timestamp": "2027-01-01 05:04:02",
+      "voltage_v": 238.9,
+      "current_a": 0.025,
+      "power_w": 3.6,
+      "energy_kwh": 119.762,
+      "next_day_pred_w": 155.4
     }
   ],
   "sensor_online": true
